@@ -1,8 +1,8 @@
 # Revisão de Qualidade dos Requisitos — ISO/IEC/IEEE 29148
 
-Revisão sistemática aplicando o checklist de características de qualidade apresentado no
-Quadro 7 da Unidade III. A GenAI foi utilizada como **etapa preliminar de triagem**; o
-julgamento final e as reescritas são de responsabilidade da análise.
+Revisão sistemática aplicando o checklist de características de qualidade da norma. A GenAI foi
+utilizada como **etapa preliminar de triagem**; o julgamento final e as reescritas são de
+responsabilidade da análise.
 
 | Característica | Pergunta orientadora |
 |---|---|
@@ -56,8 +56,8 @@ atualiza são decisões independentes, verificáveis por testes distintos.
 | **Falha** | Não ambíguo ❌ · Verificável ❌ |
 | **Origem** | ⚠️ **sugestão gerada pela IA — não veio de nenhum stakeholder** |
 
-**Problema:** é o exemplo canônico de requisito não verificável citado na seção 2.1.3.1 da
-Unidade II. A IA o propôs espontaneamente ao ser solicitada uma lista de RNFs de usabilidade.
+**Problema:** é o exemplo canônico de requisito não verificável. A IA o propôs espontaneamente ao
+ser solicitada uma lista de RNFs de usabilidade.
 
 **Decisão:** **descartado como requisito.** Reformulado em algo mensurável:
 
@@ -184,7 +184,7 @@ Requisitos que **não entraram** na especificação. A maioria foi proposta pela
 
 O padrão de falha mais frequente **não foi o requisito errado — foi o requisito não verificável**.
 Termos como *"rapidamente"*, *"tempo real"*, *"fácil de usar"* e *"logo após"* atravessam a
-elicitação inteira e são exatamente os exemplos que a Unidade I usa ao tratar de ambiguidade.
+elicitação inteira e são exemplos clássicos de ambiguidade em linguagem natural.
 
 O segundo padrão, específico do uso de GenAI: **a IA preenche lacunas com valores plausíveis em
 vez de sinalizá-las**. Dos 12 itens rejeitados, 10 vieram da IA — e os dois mais perigosos

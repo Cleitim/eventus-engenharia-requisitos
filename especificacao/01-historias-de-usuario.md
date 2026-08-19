@@ -1,6 +1,6 @@
 # Histórias de Usuário — Sistema de Gestão de Eventos (Eventus)
 
-Formato adotado (seção 3.2.2 da Unidade III):
+Formato adotado:
 
 > **Como** \<tipo de usuário\>, **quero** \<funcionalidade\>, **para** \<benefício esperado\>.
 

@@ -2,7 +2,7 @@
 ### Análise e Especificação de Requisitos com apoio de Inteligência Artificial Generativa
 
 Atividade prática da disciplina **Engenharia de Requisitos com Inteligência Artificial
-Generativa** (Unidade III, seção 3.4).
+Generativa**.
 
 A partir de um documento produzido na etapa de **elicitação**, este repositório contém a análise
 crítica das informações levantadas e os artefatos de especificação selecionados para representar
@@ -15,7 +15,7 @@ automática de documentação.
 
 ```
 .
-├── README.md                          ← reflexão sobre o uso da IA (seção 3.4.4)
+├── README.md                          ← reflexão sobre o uso da IA
 │
 ├── elicitacao/
 │   └── documento-elicitacao.md        ← entrada da atividade (inalterada)
@@ -48,10 +48,10 @@ melhor mostra o que a análise acrescentou à elicitação.
 **Claude (Anthropic)**, modelo Opus, operado via Claude Code em sessão de trabalho sobre os
 arquivos deste repositório.
 
-O modelo teve acesso ao material didático das três unidades da disciplina e ao documento de
-elicitação. Isso é relevante metodologicamente: **fornecer contexto do domínio antes de pedir
-sugestões** é justamente a boa prática recomendada na seção 2.3.1 da Unidade II, e a diferença
-na qualidade das respostas foi perceptível.
+O modelo teve acesso ao material de referência da disciplina e ao documento de elicitação. Isso é
+relevante metodologicamente: **fornecer contexto do domínio antes de pedir sugestões** é uma boa
+prática reconhecida no uso de GenAI na engenharia de requisitos, e a diferença na qualidade das
+respostas foi perceptível.
 
 ---
 
@@ -72,9 +72,8 @@ na qualidade das respostas foi perceptível.
 
 ## 3. Por que esses artefatos foram considerados os mais adequados
 
-A escolha não foi de um formato, mas de uma **combinação complementar** — exatamente o arranjo
-ilustrado na Figura 4 da Unidade III, em que uma necessidade evolui de história de usuário para
-critérios de aceitação e protótipo.
+A escolha não foi de um formato, mas de uma **combinação complementar**, em que uma necessidade
+evolui de história de usuário para critérios de aceitação e protótipo.
 
 ### Histórias de usuário — porque o insumo já vinha nesse formato
 
@@ -92,13 +91,13 @@ objetivo. Traduzi-las para Dado–Quando–Então forçou a explicitação de co
 havia declarado.
 
 O dado mais revelador: **cerca de 60% dos 79 critérios descrevem exceções, não o caminho feliz**.
-Isso confirma na prática o que a Unidade II afirma — stakeholders descrevem espontaneamente apenas
-o fluxo principal. Nenhuma entrevista mencionou evento que lota durante o preenchimento, pagamento
-confirmado após a vaga expirar, ou duas pessoas disputando a última vaga.
+Isso confirma na prática que stakeholders descrevem espontaneamente apenas o fluxo principal.
+Nenhuma entrevista mencionou evento que lota durante o preenchimento, pagamento confirmado após a
+vaga expirar, ou duas pessoas disputando a última vaga.
 
 ### Casos de uso — apenas três, e por decisão explícita
 
-A Unidade III observa que casos de uso demandam mais tempo de elaboração. Aplicando esse critério
+Casos de uso demandam mais tempo de elaboração do que os demais artefatos. Aplicando esse critério
 como filtro, foram detalhados somente os fluxos com **alta densidade de exceções e efeito
 financeiro ou sobre direitos do participante**: inscrição em evento pago, lista de espera e
 cancelamento com reembolso.
@@ -185,8 +184,8 @@ disponibilidade" foram mantidos por serem plausíveis, mas marcados 🟡 e expli
 como hipóteses a validar. Os 8 requisitos com esse marcador formam, juntos, uma pauta de reunião.
 
 **"Fácil de usar" virou requisito mensurável.** A IA propôs *"o sistema deve ser fácil de usar"* —
-o exemplo canônico de requisito não verificável, citado na própria Unidade II. Reformulado como
-RNF-15: conclusão da inscrição em no máximo 3 interações.
+o exemplo canônico de requisito não verificável. Reformulado como RNF-15: conclusão da inscrição
+em no máximo 3 interações.
 
 ### ❌ Descartadas
 
@@ -245,4 +244,4 @@ stakeholders é o resultado da análise.**
 - ISO/IEC/IEEE 29148 — *Requirements engineering*.
 - SOMMERVILLE, I. *Engenharia de Software*, 2019.
 - CLEGG, D.; BARKER, R. *Case Method Fast-Track: A RAD Approach*, 1994 (MoSCoW).
-- Material didático da disciplina — Unidades I, II e III.
+- BRASIL. Lei nº 13.709/2018 — Lei Geral de Proteção de Dados Pessoais (LGPD).

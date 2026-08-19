@@ -1,13 +1,12 @@
 # Priorização de Requisitos — MoSCoW
 
-Priorização segundo a técnica MoSCoW (Clegg; Barker, 1994), apresentada na seção 3.1.3 da
-Unidade III.
+Priorização segundo a técnica MoSCoW (Clegg; Barker, 1994).
 
 **Critérios considerados:** valor para o negócio · necessidade dos usuários · risco · dependências ·
 complexidade técnica · restrições legais.
 
 > **Ressalva importante.** A priorização abaixo é uma **proposta da análise**, não uma decisão
-> tomada. Conforme a Unidade III, a priorização não cabe ao analista isoladamente — ela envolve
+> tomada. A priorização não cabe ao analista isoladamente — ela envolve
 > representantes do negócio, usuários, gestão e equipe técnica. Este documento organiza as
 > informações e apresenta critérios para que essa decisão seja tomada, e deve ser levado a uma
 > sessão de priorização com a Eventus.

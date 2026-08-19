@@ -190,8 +190,8 @@ As nove observações do documento de elicitação, transformadas em perguntas a
   pergunta, ela originou um **documento inteiro** —
   [02-requisitos-nao-funcionais.md](02-requisitos-nao-funcionais.md) — com 18 RNFs candidatos,
   dos quais **8 estão marcados como provisórios (🟡)** e constituem pauta direta de reunião.
-- **Impacto se não respondida:** conforme a Unidade I, é o caminho clássico para um sistema
-  *funcionalmente correto, porém inadequado ao contexto de uso*.
+- **Impacto se não respondida:** é o caminho clássico para um sistema *funcionalmente correto,
+  porém inadequado ao contexto de uso*.
 
 ---
 
@@ -265,8 +265,7 @@ Pontos em que informações de diferentes stakeholders divergem entre si.
 | Participantes | *"Quando não puder participar, gostaria de cancelar minha inscrição sem precisar entrar em contato com a organização."* |
 | Organizadores | *"Nem todos os eventos permitem o cancelamento da inscrição."* |
 
-- **Natureza:** conflito **real** de interesses, do tipo descrito na seção 2.1.3.3 da Unidade II —
-  usuários querem autonomia, gestores querem controle.
+- **Natureza:** conflito **real** de interesses — usuários querem autonomia, gestores querem controle.
 - **Resolução:** o conflito **não foi resolvido arbitrariamente na análise**. Foi modelado como
   **RN-02** (política de cancelamento por evento): quando o evento permite, o participante cancela
   sozinho — atendendo integralmente a expectativa de autonomia; quando não permite, o sistema

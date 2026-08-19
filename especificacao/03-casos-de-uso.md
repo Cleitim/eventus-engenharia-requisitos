@@ -2,9 +2,8 @@
 
 ## Por que apenas três casos de uso
 
-A Unidade III observa que casos de uso, por apresentarem maior nível de detalhamento, **demandam
-mais tempo de elaboração** do que outros artefatos, e que sua utilização depende das
-características do projeto.
+Casos de uso, por apresentarem maior nível de detalhamento, **demandam mais tempo de elaboração**
+do que outros artefatos, e sua utilização depende das características do projeto.
 
 Aplicando esse critério, foram detalhados em caso de uso **somente os três fluxos com alta
 densidade de exceções e efeito financeiro ou sobre direitos do participante**:

@@ -1,8 +1,8 @@
 # Protótipos de Baixa Fidelidade — Wireframes
 
-Conforme a seção 3.2.4 da Unidade III, protótipos **não substituem os requisitos** — eles
-complementam a especificação, tornando mais fácil compreender como as funcionalidades serão
-apresentadas ao usuário e permitindo validação precoce junto aos stakeholders.
+Protótipos **não substituem os requisitos** — eles complementam a especificação, tornando mais
+fácil compreender como as funcionalidades serão apresentadas ao usuário e permitindo validação
+precoce junto aos stakeholders.
 
 **Nível de fidelidade adotado: baixo (wireframe).** A escolha é deliberada. Protótipos de baixa
 fidelidade são adequados para *discutir ideias e explorar alternativas*, que é exatamente a

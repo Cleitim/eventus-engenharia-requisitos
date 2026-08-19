@@ -1,8 +1,8 @@
 # Matriz de Rastreabilidade
 
-Conforme a Unidade I, a rastreabilidade permite relacionar cada requisito à sua origem, aos
-artefatos de especificação, aos casos de teste e às funcionalidades implementadas. É também uma
-das sete características de qualidade da ISO/IEC/IEEE 29148.
+A rastreabilidade permite relacionar cada requisito à sua origem, aos artefatos de especificação,
+aos casos de teste e às funcionalidades implementadas. É também uma das sete características de
+qualidade da ISO/IEC/IEEE 29148.
 
 Esta matriz liga: **origem na elicitação → requisito → regra de negócio → história → critérios →
 caso de uso → protótipo → pendência**.
@@ -86,7 +86,7 @@ Cada afirmação registrada na elicitação e onde ela foi parar.
 **14 falas registradas · 14 rastreadas · 0 perdidas.**
 
 Note que **4 das 14 falas viraram regras de negócio, não requisitos funcionais** — aplicando o
-critério da Unidade I: *se continua válido sem o sistema, é regra de negócio*.
+critério: *se continua válido sem o sistema, é regra de negócio*.
 
 ---
 
@@ -135,8 +135,8 @@ Duas colunas contam a história do projeto:
 
 **Coluna "Origem" dos RFs.** Doze requisitos vieram das entrevistas; **nove foram derivados na
 análise** — entre eles autenticação, notificações, detecção de conflito e validação de
-certificado, todos ausentes das falas dos stakeholders. É a evidência concreta do que a Unidade II
-chama de *necessidades implícitas*: aquilo que os usuários consideram tão óbvio que não mencionam.
+certificado, todos ausentes das falas dos stakeholders. É a evidência concreta das *necessidades
+implícitas*: aquilo que os usuários consideram tão óbvio que não mencionam.
 
 **Coluna "Confiança" dos RNFs.** Nenhum RNF veio dos stakeholders — a própria elicitação registra
 essa ausência. Dos 18 derivados, **8 permanecem provisórios**. A matriz deixa isso explícito em

@@ -1,9 +1,9 @@
 # Documento de Elicitação de Requisitos — Sistema de Gestão de Eventos
 
-> **Origem:** documento fornecido na seção 3.4.1 do material de estudo
-> (Unidade III — Análise e Especificação de Requisitos com Inteligência Artificial Generativa).
-> Este arquivo reproduz a **entrada** da atividade. Nenhuma informação foi acrescentada,
-> removida ou reinterpretada aqui — toda a análise está na pasta [`../analise/`](../analise/).
+> **Origem:** documento produzido na etapa de elicitação de requisitos e fornecido como ponto de
+> partida da atividade. Este arquivo reproduz a **entrada** do trabalho: nenhuma informação foi
+> acrescentada, removida ou reinterpretada aqui — toda a análise está na pasta
+> [`../analise/`](../analise/).
 
 ---
 

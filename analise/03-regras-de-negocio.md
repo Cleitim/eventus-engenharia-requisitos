@@ -3,7 +3,7 @@
 Regras de negócio são **políticas, normas ou decisões da organização** que orientam ou restringem
 a execução das funcionalidades. Elas não são funcionalidades.
 
-> **Critério de separação aplicado** (dica da seção 1.2.3 da Unidade I):
+> **Critério de separação aplicado:**
 > *se a informação continua válida mesmo sem a existência do sistema, provavelmente é uma regra
 > de negócio.*
 >

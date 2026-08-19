@@ -5,8 +5,9 @@
 > acessibilidade e privacidade dos dados."*
 >
 > Ou seja: **nenhum RNF deste documento veio dos stakeholders.** Todos foram derivados na análise,
-> com apoio da GenAI, a partir das categorias de atributos de qualidade do Quadro 2 da Unidade I.
-> Por isso, cada requisito abaixo carrega um marcador de confiança:
+> com apoio da GenAI, percorrendo sistematicamente as categorias de atributos de qualidade
+> (desempenho, segurança, confiabilidade, disponibilidade, usabilidade, escalabilidade e
+> conformidade). Por isso, cada requisito abaixo carrega um marcador de confiança:
 
 | Marcador | Significado |
 |---|---|
@@ -157,7 +158,7 @@ disponibilizar consulta pública que confirme sua autenticidade sem exigir auten
 
 ## Resumo por categoria
 
-| Categoria (Quadro 2 — Unidade I) | RNFs | Consolidados 🟢 | Provisórios 🟡 |
+| Categoria | RNFs | Consolidados 🟢 | Provisórios 🟡 |
 |---|---|---|---|
 | Desempenho | RNF-01 a RNF-04 | 1 | 3 |
 | Disponibilidade / Confiabilidade | RNF-05, RNF-06 | 1 | 1 |

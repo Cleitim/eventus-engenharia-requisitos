@@ -1,6 +1,7 @@
 # Critérios de Aceitação — Sistema de Gestão de Eventos (Eventus)
 
-Estrutura **Dado – Quando – Então** (*given – when – then*), conforme a seção 3.2.3 da Unidade III.
+Estrutura **Dado – Quando – Então** (*given – when – then*), amplamente empregada em abordagens de
+desenvolvimento orientado por comportamento (*behavior-driven development* — BDD).
 
 - **Dado (Given):** contexto ou estado inicial do sistema
 - **Quando (When):** ação executada pelo ator
@@ -258,8 +259,8 @@ e serve de base direta para os casos de teste.
 ### Por que a maioria dos critérios trata de exceção
 
 Cerca de **60% dos critérios descrevem situações excepcionais**, não o caminho feliz. Isso é
-proposital e reflete um ponto da Unidade II: os stakeholders descrevem espontaneamente apenas o
-fluxo principal de suas atividades. A elicitação da Eventus é um exemplo claro — nenhuma
+proposital: os stakeholders descrevem espontaneamente apenas o fluxo principal de suas
+atividades. A elicitação da Eventus é um exemplo claro — nenhuma
 entrevista menciona evento lotado durante a inscrição, pagamento confirmado após a expiração da
 reserva, ou conferência simultânea pela última vaga.
 
@@ -270,6 +271,6 @@ ao cruzar as pendências entre si, e viraram perguntas em
 
 ### Relação com os testes
 
-Conforme a seção 3.2.3.1 da Unidade III, cada linha destas tabelas é a base direta de um caso de
-teste. Os 19 critérios marcados ⚠️ **não devem gerar testes ainda**: testar um comportamento
+Cada linha destas tabelas é a base direta de um caso de teste. Os 19 critérios marcados ⚠️
+**não devem gerar testes ainda**: testar um comportamento
 baseado em pressuposto é registrar o pressuposto como se fosse acordo.
